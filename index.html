@@ -1,11 +1,69 @@
-﻿<!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kebijakan Privasi — DoScore</title><meta name="description" content="Kebijakan privasi DoScore, data yang diproses, penyimpanan, dan cara meminta penghapusan akun."><link rel="stylesheet" href="style.css"></head><body>
-<header><a class="brand" href="index.html">DoScore</a><nav aria-label="Navigasi"><a href="index.html" aria-current="page">Privasi</a><a href="delete-account.html">Hapus akun & data</a></nav></header>
-<main><p class="eyebrow">PRIVASI & KENDALI DATA</p><h1>Tugasmu. Datamu.<br>Kendalimu.</h1><p class="intro">Kebijakan Privasi DoScore</p><p class="muted">Diperbarui 8 Desember 2026 · Pengelola: Anitya C R Sinaga</p>
-<section><h2>Data yang diproses</h2><p>DoScore menyimpan nama panggilan di perangkat. Untuk sinkronisasi cloud, judul tugas, deskripsi, deadline, status, waktu selesai, dan skor dikirim ke Supabase. Supabase Authentication membuat identitas anonim untuk memisahkan data setiap pengguna. Token sesi dan antrean perubahan tugas juga disimpan di perangkat agar sesi dan sinkronisasi dapat berjalan.</p><p>Aplikasi tidak meminta pendaftaran email/password dan tidak memasang SDK iklan atau analitik aplikasi. Infrastruktur layanan dapat memproses informasi teknis koneksi, seperti alamat IP dan log permintaan, untuk menjalankan dan mengamankan layanan.</p></section>
-<section><h2>Tujuan penggunaan</h2><p>Data dipakai untuk menampilkan, menyimpan, menghitung skor, dan menyinkronkan tugas. Supabase menyediakan database dan Authentication. Koneksi cloud menggunakan HTTPS; DoScore tidak menyediakan enkripsi end-to-end.</p></section>
-<section><h2>Penyimpanan dan retensi</h2><p>Data cloud disimpan sampai tugas atau akun terkait dihapus. Antrean perubahan yang belum tersinkron disimpan di perangkat. Menghapus aplikasi atau mengganti perangkat tidak otomatis menghapus data cloud dan dapat memutus akses ke identitas anonim sebelumnya.</p><p>Backup serta log infrastruktur mengikuti konfigurasi dan retensi penyedia layanan; penghapusan data aktif tidak berarti semua salinan backup hilang seketika. Hubungi pengelola untuk informasi retensi yang berlaku pada permintaanmu.</p></section>
-<section id="deletion"><h2>Penghapusan akun dan data</h2><p>Di aplikasi, buka <strong>Profil → Hapus akun dan semua data</strong>, lalu konfirmasi. Penghapusan akun mencakup identitas anonim dan tugas cloud yang terkait. Penghapusan tugas individual tersedia di halaman detail tugas.</p><p>Jika tidak dapat mengakses aplikasi, kamu tetap bisa mengirim permintaan melalui email tanpa memasang ulang aplikasi. Pengelola perlu memverifikasi kepemilikan akun; nama panggilan tidak cukup untuk menemukan identitas cloud anonim secara pasti.</p><a class="button" href="delete-account.html">Cara meminta penghapusan</a></section>
-<section><h2>Keamanan</h2><p>Kontrol akses database membatasi akses tugas berdasarkan identitas pengguna. Tidak ada sistem yang sepenuhnya bebas risiko. Hindari memasukkan informasi sangat sensitif dalam tugas.</p></section>
-<section><h2>Kontak dan perubahan kebijakan</h2><p>Untuk pertanyaan, koreksi, atau permintaan penghapusan data, hubungi Anitya C R Sinaga di <a href="mailto:11231011@student.itk.ac.id">11231011@student.itk.ac.id</a>. Jika menghubungi melalui email, alamat email dan isi pesan digunakan untuk menangani permintaanmu. Kebijakan ini dapat diperbarui saat fitur atau layanan berubah; tanggal pembaruan ditampilkan di atas.</p></section>
-</main><footer>DoScore · Kelola tugas, pantau produktivitas.<br><a href="delete-account.html">Permintaan penghapusan akun dan data</a></footer></body></html>
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kebijakan Privasi — DoScore</title>
+    <meta name="description" content="Kebijakan privasi DoScore, data yang diproses, penyimpanan, dan cara meminta penghapusan akun.">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">DoScore</a>
+      <nav aria-label="Navigasi">
+        <a href="index.html" aria-current="page">Privasi</a>
+        <a href="delete-account.html">Hapus akun &amp; data</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">PRIVASI &amp; KENDALI DATA</p>
+      <h1>Tugasmu. Datamu.<br>Kendalimu.</h1>
+      <p class="intro">Kebijakan Privasi DoScore</p>
+      <p class="muted">Diperbarui 9 Desember 2026 · Pengelola: Anitya C R Sinaga</p>
+
+      <section>
+        <h2>Data yang diproses</h2>
+        <p>DoScore menyimpan nama panggilan di perangkat. Untuk sinkronisasi cloud, judul tugas, deskripsi, deadline, status, waktu selesai, dan skor dikirim ke Supabase. Supabase Authentication membuat identitas anonim untuk memisahkan data setiap pengguna. Token sesi dan antrean perubahan tugas yang belum tersinkron juga disimpan di perangkat.</p>
+        <p>Aplikasi tidak meminta pendaftaran email/password dan tidak memasang SDK iklan atau analitik aplikasi. Supabase menyediakan database dan Authentication untuk DoScore. Supabase dan infrastruktur layanannya dapat memproses informasi teknis koneksi, seperti alamat IP dan log permintaan, untuk menjalankan dan mengamankan layanan. Informasi lebih lanjut tersedia di <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">kebijakan privasi Supabase</a>.</p>
+      </section>
+
+      <section>
+        <h2>Tujuan penggunaan</h2>
+        <p>Data digunakan untuk menampilkan dan menyimpan tugas, menghitung skor produktivitas, menjaga sesi anonim, serta menyinkronkan tugas antarpermintaan aplikasi. Koneksi cloud menggunakan HTTPS; DoScore tidak menyediakan enkripsi end-to-end.</p>
+      </section>
+
+      <section>
+        <h2>Penyimpanan dan retensi</h2>
+        <p>Data tugas cloud disimpan sampai tugas atau akun terkait dihapus. Nama panggilan, token sesi, dan antrean perubahan yang belum tersinkron disimpan di perangkat. Menghapus aplikasi atau mengganti perangkat tidak otomatis menghapus data cloud dan dapat memutus akses ke identitas anonim sebelumnya.</p>
+        <p>Log teknis permintaan dan catatan infrastruktur pada penyedia layanan disimpan sementara selama 1 hingga 7 hari (dan maksimal 30 hari untuk log keamanan atau pemulihan sistem) sebelum dihapus secara otomatis. Penghapusan data aktif tidak berarti semua salinan cadangan hilang seketika, tetapi akan terhapus permanen mengikuti siklus rotasi tersebut.</p>
+      </section>
+
+      <section>
+        <h2>Hak dan permintaan data</h2>
+        <p>Kamu dapat menghubungi pengelola untuk meminta informasi atau salinan data, koreksi data, maupun penghapusan. Untuk membantu menemukan akun cloud anonim, sertakan ID akun dari menu <strong>Profil → Privasi &amp; Data → Salin ID akun</strong> jika tersedia. ID tersebut membantu pencarian, tetapi bukan bukti kepemilikan dengan sendirinya; pengelola dapat meminta verifikasi tambahan.</p>
+        <p>Jangan mengirim password, token sesi, secret key, atau isi tugas yang sensitif melalui email. Untuk permintaan penghapusan, lihat <a href="delete-account.html">cara meminta penghapusan akun dan data</a>.</p>
+      </section>
+
+      <section id="deletion">
+        <h2>Penghapusan akun dan data</h2>
+        <p>Di aplikasi, buka <strong>Profil → Hapus akun dan semua data</strong>, lalu konfirmasi. Penghapusan akun mencakup identitas anonim dan tugas cloud yang terkait. Alur ini juga membersihkan nama panggilan dan antrean sinkronisasi lokal. Penghapusan tugas individual tersedia di halaman detail tugas.</p>
+        <p>Jika tidak dapat mengakses aplikasi, kamu tetap dapat mengajukan permintaan melalui email tanpa memasang ulang aplikasi. Pengelola akan memeriksa permintaan dan dapat meminta informasi tambahan untuk verifikasi. Pengajuan email belum berarti penghapusan selesai; tunggu konfirmasi dari pengelola.</p>
+        <a class="button" href="delete-account.html">Cara meminta penghapusan</a>
+      </section>
+
+      <section>
+        <h2>Keamanan</h2>
+        <p>Kontrol akses database membatasi akses tugas berdasarkan identitas pengguna. Tidak ada sistem yang sepenuhnya bebas risiko. Hindari memasukkan informasi sangat sensitif dalam tugas.</p>
+      </section>
+
+      <section>
+        <h2>Kontak dan perubahan kebijakan</h2>
+        <p>Untuk pertanyaan, permintaan informasi, koreksi, atau penghapusan data, hubungi Anitya C R Sinaga di <a href="mailto:11231011@student.itk.ac.id">11231011@student.itk.ac.id</a>. Jika menghubungi melalui email, alamat email dan isi pesan digunakan untuk menangani permintaanmu. Kebijakan ini dapat diperbarui saat fitur atau layanan berubah; tanggal pembaruan ditampilkan di atas.</p>
+      </section>
+    </main>
+    <footer>
+      DoScore · Kelola tugas, pantau produktivitas.<br>
+      <a href="delete-account.html">Permintaan penghapusan akun dan data</a>
+    </footer>
+  </body>
+</html>
