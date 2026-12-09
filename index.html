@@ -22,7 +22,7 @@
 
       <section>
         <h2>Data yang diproses</h2>
-        <p>DoScore tidak memiliki registrasi atau login. Nama panggilan hanya disimpan di perangkat. Untuk sinkronisasi cloud, judul tugas, deskripsi, deadline, status, waktu selesai, dan skor dikirim ke Supabase. Supabase Authentication membuat identitas anonim acak secara otomatis untuk memisahkan data setiap perangkat. Token sesi, ID identitas anonim, dan antrean perubahan tugas yang belum tersinkron disimpan di perangkat.</p>
+        <p>DoScore tidak memiliki registrasi atau login. Nama panggilan hanya disimpan di perangkat. Untuk sinkronisasi cloud, judul tugas, deskripsi, deadline, status, waktu selesai, dan skor dikirim ke Supabase. Supabase Authentication membuat identitas anonim acak secara otomatis untuk memisahkan data setiap perangkat. Token sesi, ID identitas anonim, salinan daftar tugas terakhir (agar aplikasi tetap dapat dibuka tanpa internet), dan antrean perubahan tugas yang belum tersinkron disimpan di perangkat.</p>
         <p>Aplikasi tidak meminta email atau password dan tidak memasang SDK iklan atau analitik aplikasi. Supabase menyediakan database dan Authentication untuk DoScore. Supabase dan infrastruktur layanannya dapat memproses informasi teknis koneksi, seperti alamat IP dan log permintaan, untuk menjalankan dan mengamankan layanan. Informasi lebih lanjut tersedia di <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">kebijakan privasi Supabase</a>.</p>
       </section>
 
@@ -41,7 +41,7 @@
       <section id="deletion">
         <h2>Penghapusan data</h2>
         <p>Kamu dapat menghapus setiap tugas langsung di aplikasi melalui halaman detail tugas. Tugas yang dihapus juga dihapus dari server.</p>
-        <p>Menghapus aplikasi atau membersihkan data aplikasi menghapus nama panggilan, sesi, dan antrean sinkronisasi dari perangkat. Data tugas yang tertinggal di cloud tidak dapat diakses siapa pun dari aplikasi dan dihapus otomatis setelah 6 bulan tanpa aktivitas.</p>
+        <p>Menghapus aplikasi atau membersihkan data aplikasi menghapus nama panggilan, sesi, salinan tugas, dan antrean sinkronisasi dari perangkat. Data tugas yang tertinggal di cloud tidak dapat diakses siapa pun dari aplikasi dan dihapus otomatis setelah 6 bulan tanpa aktivitas.</p>
         <p>Karena DoScore tidak memiliki akun, pengelola tidak dapat mengenali atau memverifikasi pemilik data tertentu. Penghapusan dilakukan melalui aplikasi dan penghapusan otomatis di atas, bukan melalui permintaan email.</p>
       </section>
 
