@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Kebijakan Privasi — DoScore</title>
-    <meta name="description" content="Kebijakan privasi DoScore, data yang diproses, penyimpanan, dan cara meminta penghapusan akun.">
+    <meta name="description" content="Kebijakan privasi DoScore: data yang diproses, penyimpanan, dan penghapusan data.">
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
@@ -12,7 +12,6 @@
       <a class="brand" href="index.html">DoScore</a>
       <nav aria-label="Navigasi">
         <a href="index.html" aria-current="page">Privasi</a>
-        <a href="delete-account.html">Hapus akun &amp; data</a>
       </nav>
     </header>
     <main>
@@ -23,47 +22,41 @@
 
       <section>
         <h2>Data yang diproses</h2>
-        <p>DoScore menyimpan nama panggilan di perangkat. Untuk sinkronisasi cloud, judul tugas, deskripsi, deadline, status, waktu selesai, dan skor dikirim ke Supabase. Supabase Authentication membuat identitas anonim untuk memisahkan data setiap pengguna. Token sesi dan antrean perubahan tugas yang belum tersinkron juga disimpan di perangkat.</p>
-        <p>Aplikasi tidak meminta pendaftaran email/password dan tidak memasang SDK iklan atau analitik aplikasi. Supabase menyediakan database dan Authentication untuk DoScore. Supabase dan infrastruktur layanannya dapat memproses informasi teknis koneksi, seperti alamat IP dan log permintaan, untuk menjalankan dan mengamankan layanan. Informasi lebih lanjut tersedia di <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">kebijakan privasi Supabase</a>.</p>
+        <p>DoScore tidak memiliki registrasi atau login. Nama panggilan hanya disimpan di perangkat. Untuk sinkronisasi cloud, judul tugas, deskripsi, deadline, status, waktu selesai, dan skor dikirim ke Supabase. Supabase Authentication membuat identitas anonim acak secara otomatis untuk memisahkan data setiap perangkat. Token sesi, ID identitas anonim, dan antrean perubahan tugas yang belum tersinkron disimpan di perangkat.</p>
+        <p>Aplikasi tidak meminta email atau password dan tidak memasang SDK iklan atau analitik aplikasi. Supabase menyediakan database dan Authentication untuk DoScore. Supabase dan infrastruktur layanannya dapat memproses informasi teknis koneksi, seperti alamat IP dan log permintaan, untuk menjalankan dan mengamankan layanan. Informasi lebih lanjut tersedia di <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">kebijakan privasi Supabase</a>.</p>
       </section>
 
       <section>
         <h2>Tujuan penggunaan</h2>
-        <p>Data digunakan untuk menampilkan dan menyimpan tugas, menghitung skor produktivitas, menjaga sesi anonim, serta menyinkronkan tugas antarpermintaan aplikasi. Koneksi cloud menggunakan HTTPS; DoScore tidak menyediakan enkripsi end-to-end.</p>
+        <p>Data digunakan untuk menampilkan dan menyimpan tugas, menghitung skor produktivitas, menjaga sesi anonim, serta menyinkronkan tugas antara aplikasi dan server. Koneksi cloud menggunakan HTTPS; DoScore tidak menyediakan enkripsi end-to-end.</p>
       </section>
 
       <section>
         <h2>Penyimpanan dan retensi</h2>
-        <p>Data tugas cloud disimpan sampai tugas atau akun terkait dihapus. Nama panggilan, token sesi, dan antrean perubahan yang belum tersinkron disimpan di perangkat. Menghapus aplikasi atau mengganti perangkat tidak otomatis menghapus data cloud dan dapat memutus akses ke identitas anonim sebelumnya.</p>
+        <p>Data tugas di cloud terikat ke satu instalasi aplikasi di satu perangkat. Data tersebut tidak dapat dipindahkan ke perangkat lain dan tidak dapat dipulihkan. Jika aplikasi dihapus, data aplikasi dibersihkan, atau kamu berganti perangkat, tugas di cloud tidak dapat diakses lagi.</p>
+        <p>Data tugas di cloud disimpan sampai tugas dihapus di aplikasi. Jika aplikasi tidak dibuka selama 6 bulan, identitas anonim beserta seluruh tugasnya dihapus otomatis dari server.</p>
         <p>Log teknis permintaan dan catatan infrastruktur pada penyedia layanan disimpan sementara selama 1 hingga 7 hari (dan maksimal 30 hari untuk log keamanan atau pemulihan sistem) sebelum dihapus secara otomatis. Penghapusan data aktif tidak berarti semua salinan cadangan hilang seketika, tetapi akan terhapus permanen mengikuti siklus rotasi tersebut.</p>
       </section>
 
-      <section>
-        <h2>Hak dan permintaan data</h2>
-        <p>Kamu dapat menghubungi pengelola untuk meminta informasi atau salinan data, koreksi data, maupun penghapusan. Untuk membantu menemukan akun cloud anonim, sertakan ID akun dari menu <strong>Profil → Privasi &amp; Data → Salin ID akun</strong> jika tersedia. ID tersebut membantu pencarian, tetapi bukan bukti kepemilikan dengan sendirinya; pengelola dapat meminta verifikasi tambahan.</p>
-        <p>Jangan mengirim password, token sesi, secret key, atau isi tugas yang sensitif melalui email. Untuk permintaan penghapusan, lihat <a href="delete-account.html">cara meminta penghapusan akun dan data</a>.</p>
-      </section>
-
       <section id="deletion">
-        <h2>Penghapusan akun dan data</h2>
-        <p>Di aplikasi, buka <strong>Profil → Hapus akun dan semua data</strong>, lalu konfirmasi. Penghapusan akun mencakup identitas anonim dan tugas cloud yang terkait. Alur ini juga membersihkan nama panggilan dan antrean sinkronisasi lokal. Penghapusan tugas individual tersedia di halaman detail tugas.</p>
-        <p>Jika tidak dapat mengakses aplikasi, kamu tetap dapat mengajukan permintaan melalui email tanpa memasang ulang aplikasi. Pengelola akan memeriksa permintaan dan dapat meminta informasi tambahan untuk verifikasi. Pengajuan email belum berarti penghapusan selesai; tunggu konfirmasi dari pengelola.</p>
-        <a class="button" href="delete-account.html">Cara meminta penghapusan</a>
+        <h2>Penghapusan data</h2>
+        <p>Kamu dapat menghapus setiap tugas langsung di aplikasi melalui halaman detail tugas. Tugas yang dihapus juga dihapus dari server.</p>
+        <p>Menghapus aplikasi atau membersihkan data aplikasi menghapus nama panggilan, sesi, dan antrean sinkronisasi dari perangkat. Data tugas yang tertinggal di cloud tidak dapat diakses siapa pun dari aplikasi dan dihapus otomatis setelah 6 bulan tanpa aktivitas.</p>
+        <p>Karena DoScore tidak memiliki akun, pengelola tidak dapat mengenali atau memverifikasi pemilik data tertentu. Penghapusan dilakukan melalui aplikasi dan penghapusan otomatis di atas, bukan melalui permintaan email.</p>
       </section>
 
       <section>
         <h2>Keamanan</h2>
-        <p>Kontrol akses database membatasi akses tugas berdasarkan identitas pengguna. Tidak ada sistem yang sepenuhnya bebas risiko. Hindari memasukkan informasi sangat sensitif dalam tugas.</p>
+        <p>Kontrol akses database membatasi akses tugas berdasarkan identitas anonim masing-masing perangkat. Tidak ada sistem yang sepenuhnya bebas risiko. Hindari memasukkan informasi sangat sensitif dalam tugas.</p>
       </section>
 
       <section>
         <h2>Kontak dan perubahan kebijakan</h2>
-        <p>Untuk pertanyaan, permintaan informasi, koreksi, atau penghapusan data, hubungi Anitya C R Sinaga di <a href="mailto:11231011@student.itk.ac.id">11231011@student.itk.ac.id</a>. Jika menghubungi melalui email, alamat email dan isi pesan digunakan untuk menangani permintaanmu. Kebijakan ini dapat diperbarui saat fitur atau layanan berubah; tanggal pembaruan ditampilkan di atas.</p>
+        <p>Untuk pertanyaan tentang kebijakan privasi ini, hubungi Anitya C R Sinaga di <a href="mailto:11231011@student.itk.ac.id">11231011@student.itk.ac.id</a>. Jika menghubungi melalui email, alamat email dan isi pesan digunakan untuk menjawab pertanyaanmu. Kebijakan ini dapat diperbarui saat fitur atau layanan berubah; tanggal pembaruan ditampilkan di atas.</p>
       </section>
     </main>
     <footer>
-      DoScore · Kelola tugas, pantau produktivitas.<br>
-      <a href="delete-account.html">Permintaan penghapusan akun dan data</a>
+      DoScore · Kelola tugas, pantau produktivitas.
     </footer>
   </body>
 </html>
